@@ -16,13 +16,13 @@
 /* Day is drafting paper. Night is the default without JavaScript. */
 :root {
   color-scheme: dark;
-  --ground: #0c1236;
-  --panel: #131b4a;
-  --line: #2f3b7c;
-  --ink: #eff2ff;
-  --soft: #b0badf;
+  --ground: #0a0a0a;
+  --panel: #161616;
+  --line: #333333;
+  --ink: #f5f5f5;
+  --soft: #b4b4b4;
   --key: #7fdcff;
-  --on-key: #0c1236;
+  --on-key: #0a0a0a;
   --warm: #ffcb52;
   --mesh: 127 220 255;
 }
