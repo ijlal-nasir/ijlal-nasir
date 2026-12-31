@@ -1,7 +1,10 @@
+import "@fontsource-variable/martian-mono/standard.css";
 import "@fontsource-variable/schibsted-grotesk";
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+
+import { themeScript } from "@/components/theme";
 
 const title = "Ijlal Nasir: tech lead by day, founder by night";
 const description = "Senior full-stack engineer and tech lead in Islamabad. Maker of Postpane, Liftpane and Fluffaboo, and open to select product work.";
@@ -15,7 +18,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description, images: ["/og.png"] },
 };
 
-export const viewport: Viewport = { themeColor: "#a9d8ff" };
+export const viewport: Viewport = { themeColor: "#0c1236" };
 
 const person = {
   "@context": "https://schema.org",
@@ -38,7 +41,10 @@ const person = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
