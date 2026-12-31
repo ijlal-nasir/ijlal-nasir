@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #14203d;
+  --color-soft: #4c5776;
+  --color-line: #d9e0ee;
+  --color-hill: #2c6a58;
+  --color-mist: #edf4fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  color: var(--color-ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* The day slider: a plain track with a sun or moon for a handle. */
+.day {
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  background: transparent;
+  cursor: grab;
+}
+.day:active {
+  cursor: grabbing;
+}
+.day::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 4px;
+  background: color-mix(in srgb, #fff 65%, transparent);
+}
+.day::-moz-range-track {
+  height: 4px;
+  border-radius: 4px;
+  background: color-mix(in srgb, #fff 65%, transparent);
+}
+.day::-webkit-slider-thumb {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  margin-top: -14px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: var(--handle);
+}
+.day::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: var(--handle);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
